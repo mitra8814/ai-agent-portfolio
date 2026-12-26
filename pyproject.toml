@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-agent-portfolio"
+version = "0.1.0"
+description = "Educational portfolio: production-style conversational AI agent architecture (FSM, policy engine, tool calling, memory, queues, workers)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "mitra8814" }]
+keywords = ["ai-agent", "conversation-engine", "state-machine", "tool-calling", "llm", "portfolio"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
